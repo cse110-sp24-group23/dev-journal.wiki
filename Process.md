@@ -11,7 +11,7 @@ Based on our research, we developed many user stories that encompass our own exp
 We consolidated our user stories and brainstormed features that would best suit the needs of our target user base. We sorted these features by how crucial they were to the functionality of Noted, and used these features to create a rough outline of what pages would be needed. We also defined our non-functional features.
 
 ## App design
-During our meetings, we made fat marker sketches that eventually got translated to more concrete wireframes, which are both available to view on our Miro. For more detailed layouts, we created a Figma prototype that utilizes the [styling guide](docs/branding/style-guide.png) we developed.
+During our meetings, we made fat marker sketches that eventually got translated to more concrete wireframes, which are both available to view on our Miro. For more detailed layouts, we created a Figma prototype that utilizes the [styling guide](docs/branding/style-guide.png) in the docs/branding folder.
 
 ## Issue tracking
 We split our features into detailed issues using an issue template. We created parent issues for the more general tasks, such as implementing the notes page, and sub issues for more specific issues, such as writing the boilerplate HTML for the notes page. Each issue included detailed steps for how to complete the task, and was tagged with its level of difficulty. We assigned issues to team members such that everyone had a roughly equal amount of work to complete. If someone wanted to know who was working on an issue, they could refer to the issue itself and see who was assigned to it.

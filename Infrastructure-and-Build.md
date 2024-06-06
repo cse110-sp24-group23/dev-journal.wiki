@@ -5,7 +5,11 @@
 ![CICD Pipeline](images/cicd.drawio.svg)
 
 Our pipeline consists of 4 major parts: code style, tests, pull requests, and manual code review.
-All of the github actions can be found in the [Workflows Directory](https://github.com/cse110-sp24-group23/dev-journal/tree/main/.github/workflows) of the main repo.
+
+We use [Jest](https://jestjs.io/) with [Puppeteer](https://pptr.dev/) for testing, [ESLint](https://eslint.org/) for linting,
+and [Prettier](https://prettier.io/docs/en/editors.html) for code styling. 
+
+All of the github actions can be found in the [Workflows Directory](https://github.com/cse110-sp24-group23/dev-journal/tree/main/.github/workflows) of the main repo. 
 These are fairly self explanatory, but a deeper dive into our E2E Testing framework is as follows:
 
 ## End to End Testing Framework

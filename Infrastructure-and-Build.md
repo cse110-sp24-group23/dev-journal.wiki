@@ -7,10 +7,10 @@
 Our pipeline consists of 4 major parts: code style, tests, pull requests, and manual code review.
 
 We use [Jest](https://jestjs.io/) with [Puppeteer](https://pptr.dev/) for testing, [ESLint](https://eslint.org/) for linting,
-and [Prettier](https://prettier.io/docs/en/editors.html) for code styling. 
+and [Prettier](https://prettier.io/docs/en/editors.html) for code styling.
 
-All of the github actions can be found in the [Workflows Directory](https://github.com/cse110-sp24-group23/dev-journal/tree/main/.github/workflows) of the main repo. 
-These are fairly self explanatory, but a deeper dive into our E2E Testing framework is as follows:
+All of the github actions can be found in the [Workflows Directory](https://github.com/cse110-sp24-group23/dev-journal/tree/main/.github/workflows) of the main repo.
+Some notable processes in our Pipeline:
 
 ## End to End Testing Framework
 
@@ -46,3 +46,9 @@ When testing locally, adding the code snippet below to the `package.json` makes 
   }
 }
 ```
+
+## Deployment
+
+Deployment is fairly simple - we make use of Cloudflare Pages automatic deployment.
+Like above, we specifically deploy on the `src/` folder and treat it to be our root folder.
+On any push to our `main` branch (which is our "Production" branch in Cloudflare), Cloudflare will automatically build the site for us using Jekyll.

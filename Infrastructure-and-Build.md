@@ -7,7 +7,7 @@
 Our pipeline consists of 4 major parts: code style, tests, pull requests, and manual code review.
 
 We use [Jest](https://jestjs.io/) with [Puppeteer](https://pptr.dev/) for testing, [ESLint](https://eslint.org/) for linting,
-and [Prettier](https://prettier.io/docs/en/editors.html) for code styling.
+[Prettier](https://prettier.io/docs/en/editors.html) for code styling, and [JSDoc](https://github.com/jsdoc/jsdoc) for documentation generation.
 
 All of the github actions can be found in the [Workflows Directory](https://github.com/cse110-sp24-group23/dev-journal/tree/main/.github/workflows) of the main repo.
 Some notable processes in our Pipeline:
@@ -52,3 +52,9 @@ When testing locally, adding the code snippet below to the `package.json` makes 
 Deployment is fairly simple - we make use of Cloudflare Pages automatic deployment.
 Like above, we specifically deploy on the `src/` folder and treat it to be our root folder.
 On any push to our `main` branch (which is our "Production" branch in Cloudflare), Cloudflare will automatically build the site for us using Jekyll.
+
+## Documentation
+
+Our code documentation is automatically generated using `JSDoc`, which follows from proper comment formatting in the javascript code itself.
+We then take this documentation and deploy it to Cloudflare, noting that documentation only will exist for `dev` (for internal use) and `main` branches,
+the latter of the two being treated as the "official" documentation for the code.

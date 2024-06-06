@@ -34,7 +34,7 @@ A special `jest-e2e-config.json` file lives within the end-to-end test directory
 
 When testing locally, adding the code snippet below to the `package.json` makes the testing process viewable, in case you are running into any testing issues.
 
-```json
+```javascript
 "jest-puppeteer": {
     launch: {
         headless: false,

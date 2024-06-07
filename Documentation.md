@@ -3,6 +3,7 @@ The implementation can be found in the src folder, which holds the HTML, CSS, an
 
 ## How it Works
 
+
 ## Code Map
 
 [Documentation for method definitions](https://docs-dev-journal.pages.dev/)

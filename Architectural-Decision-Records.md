@@ -1,6 +1,13 @@
+## Contents
+1. Using GitHub Projects
+2. Using localStorage to make and maintain the database
+3. Style Guide
+4. Using SimpleMDE for Markdown Functionality
+5. Using Cloudflare for Hosting Page
+
 Our [ADR files](https://github.com/cse110-sp24-group23/dev-journal/tree/dev/docs/adr) can be found in docs/adr.
 
-# Using GitHub Projects
+## Using GitHub Projects
 
 ### Context and Problem Statement
 
@@ -22,7 +29,7 @@ us maintain a centralized record from planning till delivering the finished prod
 
 
 
-# Using localStorage to make and maintain the database
+## Using localStorage to make and maintain the database
 
 ### Context and Problem Statement
 
@@ -45,7 +52,7 @@ using a tool that most of the team is unfamiliar with.
 
 
 
-# Style Guide ADR
+## Style Guide
 
 ![Style Guide](../branding/style-guide.png)
 
@@ -88,7 +95,7 @@ Due to the iron triangle constraint of time, our group opted not to create these
 
 
 
-# Markdown Functionality
+## Using SimpleMDE for Markdown Functionality
 
 ### Context and Problem Statement
 
@@ -121,7 +128,7 @@ vulnerable data that an XSS attack could exploit. We decided this wasn’t a lar
 
 
 
-# Using Cloudflare for Hosting Page
+## Using Cloudflare for Hosting Page
 
 ### Context and Problem Statement
 

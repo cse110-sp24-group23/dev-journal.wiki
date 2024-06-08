@@ -9,9 +9,9 @@ The implementation can be found in the src folder, which holds the HTML, CSS, an
 [Documentation for method definitions](https://docs-dev-journal.pages.dev/)
 
 ### Calendar
-When you open Noted, you land on `calendar.html`. The `calendar.html` has a table with 7 rows and columns. The first row has the days of the week. The rest of the rows are populated based on the current month. 
+When you open Noted, you land on `calendar.html`. The `calendar.html` has a table with 6 rows and 7 columns. The first row has the days of the week. The rest of the rows are populated based on the current month. 
 
-When the calendar page is loaded, `calendar.js` makes a new instance `calendar` of the Calendar class, located in `calendar-class.js`. The days of the current month is populated using the `calendar.populateMonthView()` function. `populateMonthView()` gets the rollover dates from the previous month, the dates from the current month and the rollover dates for the next month, and makes it into a list of dates: `datesList`. The dates of the current month from `dateList` are populated as is. If the date is part of the previous or the next month, a class name `rollover-date` is added to the HTML element so that they can be grayed out. 
+When the calendar page is loaded, `calendar.js` makes a new instance `Calendar` of the Calendar class, located in `calendar-class.js`. The days of the current month is populated using the `calendar.populateMonthView()` function. `populateMonthView()` gets the rollover dates from the previous month, the dates from the current month and the rollover dates for the next month, and makes it into a list of dates: `datesList`. The dates of the current month from `dateList` are populated as is. If the date is part of the previous or the next month, a class name `rollover-date` is added to the HTML element so that they can be grayed out. 
 
 If a date matches the current day, we add the class name `current-date` to the HTML element so that it can be highlighted in a darker blue from the rest of the calendar. When the previous month button is clicked, `prevMonthView()` updates the current month and year variables and populates the months based on that. Similarly when the next month button is clicked, `nextMonthView()` updates the current month and year variables and populates the months based on that. 
 

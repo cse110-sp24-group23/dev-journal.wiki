@@ -54,7 +54,7 @@ using a tool that most of the team is unfamiliar with.
 
 ## Style Guide
 
-![Style Guide](../branding/style-guide.png)
+_Images used in the style guide are available to view on the [Style Guide ADR file](https://github.com/cse110-sp24-group23/dev-journal/blob/dev/docs/adr/053024-Style-Guide.md)_
 
 ### Context
 
@@ -62,7 +62,6 @@ Branding, colors, typography, and logos are all essential for conveying an ident
 
 ### Goat Logo & Branding
 
-![Brand logo](../../src/assets/icons/brand-logo.svg)
 A goat was chosen for our logo in order to reflect our team branding. We are team 23 of CSE 110, and decided to name our group "LeGroup" after Lebron James because he wears the number 23 on his jersey. Rather than choosing to use an image of Lebron as our logo, we decided to use a goat, as many refer to Lebron James as the GOAT, or Greatest of All Time. The colors of the goat were stylized according to our brand colors, and we wanted the goat to appear friendly and simple, much like our web app.
 
 ### Colors

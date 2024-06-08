@@ -7,7 +7,7 @@ To run Noted locally, first clone the repo by running
 
 The dev journal does have an outside dependency for the markdown editor called SimpleMDE. 
 
-All the important code is located in the 'src' folder. This has all the code for each page and the navbar that connects them all. 
+All the important code is located in the 'src' folder. This has all the code for each page (calendar, settings, daily log, accomplishments, notes, and password) and the navbar that connects them all. 
 
 
 

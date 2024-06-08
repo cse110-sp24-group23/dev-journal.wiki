@@ -29,10 +29,9 @@ Maintainability
 
 ## Features
 * Navigation bar to easily access different pages
-* Password protection (user can disable it)
 * Daily log with sections for a structured reflection
 * Calendar with clickable days: clicking on a day takes you to its respective daily log
-* Calendar populates with days based on the month
-* Markdown editing functionality (user can disable it for accessibility)
+* Calendar shows which dates have logs completed and accomplishments associated with them
+* Markdown editing functionality (user can disable it for full keyboard accessibility)
 * Notes page where users can view, add, delete, and edit notes
-* Accomplishments can be logged on the Daily Logs page, but it will be populated on the Accomplishments page
+* Accomplishments can be logged on the Daily Logs page. They are then populated on the Accomplishments page to have a summary of accomplishments by month, year, or all over time.

@@ -1,9 +1,9 @@
 ## Contents
-1. Using GitHub Projects
-2. Using localStorage to make and maintain the database
-3. Style Guide
-4. Using SimpleMDE for Markdown Functionality
-5. Using Cloudflare for Hosting Page
+1. [Using GitHub Projects](https://github.com/cse110-sp24-group23/dev-journal/wiki/Architectural-Decision-Records#using-github-projects)
+2. [Using localStorage to make and maintain the database](https://github.com/cse110-sp24-group23/dev-journal/wiki/Architectural-Decision-Records#using-localStorage-to-make-and-maintain-the-database)
+3. [Style Guide](https://github.com/cse110-sp24-group23/dev-journal/wiki/Architectural-Decision-Records#style-guide)
+4. [Using SimpleMDE for Markdown Functionality](https://github.com/cse110-sp24-group23/dev-journal/wiki/Architectural-Decision-Records#using-simpleMDE-for-markdown-functionality)
+5. [Using Cloudflare for Hosting Page](https://github.com/cse110-sp24-group23/dev-journal/wiki/Architectural-Decision-Records#using-cloudflare-for-hosting-page)
 
 Our [ADR files](https://github.com/cse110-sp24-group23/dev-journal/tree/dev/docs/adr) can be found in docs/adr.
 

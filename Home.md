@@ -17,7 +17,7 @@ Accessibility
 * Must be functional through keyboard interactions
 * Images and Icons must have alternate labels
 * Graceful degradation
-* Visible and maintains volatile design on different devices
+* Visible and maintains responsive design on different devices
 
 Usability
 * Features must be intuitive for developers

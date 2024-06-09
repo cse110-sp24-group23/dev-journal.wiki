@@ -7,7 +7,7 @@ As developers, we often struggle with keeping track of our personal workflow and
 ## Functional Overview
 
 ### Functional Requirements: 
-* User must be able to access daily logs where they can update their progress for the day
+* User must be able to access daily logs where they can update their progress of the day
 * User must be able to log accomplishments, which will populate on a separate page for easy access
 * User must be able to log information separately from the daily progress logs for further reference
 
@@ -17,6 +17,7 @@ Accessibility
 * Must be functional through keyboard interactions
 * Images and Icons must have alternate labels
 * Graceful degradation
+* Visible and maintains volatile design on different devices
 
 Usability
 * Features must be intuitive for developers

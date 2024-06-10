@@ -22,7 +22,7 @@ Finally, after using the `Record` class to create a new Record, the `LocalStorag
 The final backend file is `mde-mode-api.js`, which is used to get or set the status of whether or not the user wants there to be markdown editing functionality or not for the notes and daily log. The main reason for disabling markdown editing is for keyboard-only users, who would get stuck in a markdown editor due to not being able to tab or Enter out of it, since tabbing and Entering just create indents or new lines in the markdown editors.
 
 ### Calendar
-When you open Noted, you land on `calendar.html`. The `calendar.html` has a table with 6 rows and 7 columns. The first row has the days of the week. The rest of the rows are populated based on the current month. 
+When you open Noted, you land on `calendar.html`. The `calendar.html` has a table with one header row as well as a body with 6 rows and 7 columns. The header row has the days of the week. The rest of the rows are populated based on the current month. 
 
 When the calendar page is loaded, `calendar.js` makes a new instance `Calendar` of the Calendar class, located in `calendar-class.js`. The days of the current month are populated using the `calendar.populateMonthView()` function. `populateMonthView()` gets the rollover dates from the previous month, the dates from the current month and the rollover dates for the next month, and makes it into a list of dates: `datesList`. The dates of the current month from `datesList` are populated as is. If the date is part of the previous or the next month, a class name `rollover-date` is added to the HTML element so that they can be grayed out. 
 

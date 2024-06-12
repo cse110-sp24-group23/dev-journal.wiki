@@ -1,8 +1,7 @@
 ## Basic Usage
 The implementation can be found in the [src folder](https://github.com/cse110-sp24-group23/dev-journal/tree/dev/src), which holds the HTML, CSS, and JS files for each of the pages, assets and icons, as well as the implementation of the backend storage.
 
-## How it Works
-
+For more information, please check our [onboarding instructions](https://github.com/cse110-sp24-group23/dev-journal/blob/main/docs/onboarding.md).
 
 ## Code Map
 
